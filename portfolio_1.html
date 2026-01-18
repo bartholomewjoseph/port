@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Bartholomew - Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Joseph Bartholomew</h1>
+            <p class="title">Data Analyst</p>
+            <p class="experience">3 Years of Experience</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.1em; color: #555; line-height: 1.8;">
+                I am a dedicated Data Analyst with 3 years of hands-on experience in transforming raw data into actionable insights. My expertise spans across survey design and data collection using KoboToolbox, database management with SQL and PostgreSQL, data visualization with Power BI, geospatial analysis using QGIS, and advanced analytics with Python and Excel. I am passionate about leveraging data to solve real-world problems and drive informed decision-making.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background: #f9f9f9;">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">KoboToolbox</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">SQL</div>
+                <div class="skill-card">Power BI</div>
+                <div class="skill-card">PostgreSQL</div>
+                <div class="skill-card">QGIS</div>
+                <div class="skill-card">Excel</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: KoboToolbox Survey -->
+                <!-- INTERACTIVE NCD SURVEY PROJECT (UPDATED) -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Non-Communicable Disease Awareness Survey (NCD)</h3>
+                    </div>
+
+                    <div class="project-body">
+
+                        <!-- Embedded Interactive Kobo Survey -->
+                        <iframe 
+                            class="map-embed"
+                            src="https://ee.kobotoolbox.org/x/EP8f2364"
+                            loading="lazy">
+                        </iframe>
+
+                        <p>
+                            An interactive community-based health survey designed to assess awareness,
+                            risk factors, and knowledge of non-communicable diseases such as hypertension,
+                            diabetes, and cardiovascular conditions. Data was collected digitally using
+                            KoboToolbox to support evidence-based public health planning.
+                        </p>
+
+                        <!-- Interactive Insight Panel -->
+                        <button class="toggle-btn" onclick="toggleNCDInsights()">
+                            View Key Survey Insights
+                        </button>
+
+                        <div class="insights" id="ncdSurveyInsights">
+                            <ul>
+                                <li>Low awareness of NCD risk factors in rural communities</li>
+                                <li>High prevalence of lifestyle-related risk behaviors</li>
+                                <li>Clear gaps identified for targeted health education</li>
+                                <li>Survey supports policy-level decision making</li>
+                            </ul>
+                        </div>
+
+                        <a href="https://ee.kobotoolbox.org/x/EP8f2364"
+                        target="_blank"
+                        class="project-link">
+                            Open Full Survey →
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 2: SQL Data Cleaning - Placeholder -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>SQL Data Cleaning Project</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>Advanced data cleaning and transformation project using SQL and PostgreSQL. This project demonstrates expertise in handling messy datasets, removing duplicates, standardizing formats, and ensuring data quality for downstream analysis.</p>
+                        <a href="https://github.com/bartholomewjoseph/-Data-CLeaning.git" target="_blank" class="project-link">View Project →</a>
+                    </div>
+                </div>
+ 
+                <!-- Project 3: Additional Project - Placeholder -->
+                <!-- <div class="project-card">
+                    <div class="project-header">
+                        <h3>Data Analysis Project</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>A comprehensive data analysis project showcasing skills in Python, SQL, and data visualization. This project involves end-to-end data processing, statistical analysis, and creating interactive dashboards.</p>
+                        <span class="placeholder-tag">Coming Soon</span>
+                    </div>
+                </div> -->
+
+                <!-- Project 4: Additional Project - Placeholder -->
+                <div class="project-card">
+                     <!-- FELT GIS PROJECT -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>Kaduna Microplanning GIS Project</h3>
+                </div>
+                <div class="project-body">
+                    <iframe 
+                        class="map-embed"
+                        src="https://felt.com/embed/map/Kaduna-Microplanning-GIS-Qjrl67WbRtmQBgjbEQnKkC?loc=7.86,8.674,5.64z">
+                    </iframe>
+
+                    <p>
+                        Interactive GIS microplanning map built for health and population planning.
+                        Includes wards, settlements, service points, and spatial coverage analysis.
+                    </p>
+
+                    <a href="https://felt.com/map/Kaduna-Microplanning-GIS-Qjrl67WbRtmQBgjbEQnKkC?share=1"
+                       target="_blank"
+                       class="project-link">
+                        Open Full Map on Felt →
+                    </a>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background: #f9f9f9;">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p style="text-align: center; color: #666; font-size: 1.1em; margin-bottom: 40px;">
+                I'm always open to discussing new projects, opportunities, or collaborations. Feel free to reach out!
+            </p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div style="font-size: 2em; color: #667eea;">📧</div>
+                    <a href="mailto:josephbartholomew15@gmail.com" class="contact-link">josephbartholomew15@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <div style="font-size: 2em; color: #667eea;">📱</div>
+                    <a href="https://wa.me/2348155186709" target="_blank" class="contact-link">+234 815 518 6709</a>
+                </div>
+                <div class="contact-item">
+                    <div style="font-size: 2em; color: #667eea;">💼</div>
+                    <a href="http://www.linkedin.com/in/bartholomew-joseph" target="_blank" class="contact-link">LinkedIn Profile</a>
+                </div>
+                <div class="contact-item">
+                    <div style="font-size: 2em; color: #667eea;">💻</div>
+                    <a href="https://github.com/bartholomewjoseph" target="_blank" class="contact-link">GitHub Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Joseph Bartholomew. All Rights Reserved.</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Built with passion for data and analytics</p>
+        </div>
+    </footer>
+<script>
+    function toggleNCDInsights() {
+        const panel = document.getElementById("ncdSurveyInsights");
+        panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+</script>
+</body>
+</html>
